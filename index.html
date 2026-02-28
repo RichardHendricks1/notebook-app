@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的笔记本</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 我的笔记本</h1>
+            <button id="newNoteBtn" class="btn btn-primary">+ 新建笔记</button>
+        </header>
+        
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索笔记...">
+        </div>
+
+        <div class="main-content">
+            <div class="notes-list" id="notesList">
+                <!-- 笔记列表将在这里动态生成 -->
+            </div>
+            
+            <div class="note-editor" id="noteEditor">
+                <input type="hidden" id="noteId">
+                <input type="text" id="noteTitle" class="note-title" placeholder="笔记标题">
+                <textarea id="noteContent" class="note-content" placeholder="在这里输入笔记内容..."></textarea>
+                <div class="note-actions">
+                    <button id="saveNoteBtn" class="btn btn-success">保存</button>
+                    <button id="cancelNoteBtn" class="btn btn-secondary">取消</button>
+                    <button id="deleteNoteBtn" class="btn btn-danger">删除</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
